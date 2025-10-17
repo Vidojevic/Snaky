@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Snaky" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Option virtualFolders="MainMenu/;Assets/;EntityCreator/;Snake/;Game/;MoveDirection/;MoveDirection/IMoveDirection/;MoveDirection/MoveDirection/;Snake/SnakeComponent/;Player/;LootGenerator/;LootGenerator/LootComponents/;GraphicalInterface/;Collision/;Collision/CollisionResolution/;Collision/CollisionResolution/Interface/;GameState/;MainMenu/OptionComponent/;MainMenu/Rankings/;MainMenu/Rankings/ScoreComponent/" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Snaky" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="./" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Snaky" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="./" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-std=gnu++14" />
+			<Add directory="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/include" />
+		</Compiler>
+		<Linker>
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libFLAC.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libfreetype.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libogg.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libopenal32.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-main.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-main-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libvorbis.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libvorbisenc.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libvorbisfile.a" />
+			<Add directory="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib" />
+		</Linker>
+		<Unit filename="Assets.cpp">
+			<Option virtualFolder="Assets/" />
+		</Unit>
+		<Unit filename="Assets.h">
+			<Option virtualFolder="Assets/" />
+		</Unit>
+		<Unit filename="BottomCollisionResolution.cpp">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="BottomCollisionResolution.h">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="Collision.cpp">
+			<Option virtualFolder="Collision/" />
+		</Unit>
+		<Unit filename="Collision.h">
+			<Option virtualFolder="Collision/" />
+		</Unit>
+		<Unit filename="EntityCreator.cpp">
+			<Option virtualFolder="EntityCreator/" />
+		</Unit>
+		<Unit filename="EntityCreator.h">
+			<Option virtualFolder="EntityCreator/" />
+		</Unit>
+		<Unit filename="Game.cpp">
+			<Option virtualFolder="Game/" />
+		</Unit>
+		<Unit filename="Game.h">
+			<Option virtualFolder="Game/" />
+		</Unit>
+		<Unit filename="GameState.cpp">
+			<Option virtualFolder="GameState/" />
+		</Unit>
+		<Unit filename="GameState.h">
+			<Option virtualFolder="GameState/" />
+		</Unit>
+		<Unit filename="GraphicalInterface.cpp">
+			<Option virtualFolder="GraphicalInterface/" />
+		</Unit>
+		<Unit filename="GraphicalInterface.h">
+			<Option virtualFolder="GraphicalInterface/" />
+		</Unit>
+		<Unit filename="ICollisionResolution.cpp">
+			<Option virtualFolder="Collision/CollisionResolution/Interface/" />
+		</Unit>
+		<Unit filename="ICollisionResolution.h">
+			<Option virtualFolder="Collision/CollisionResolution/Interface/" />
+		</Unit>
+		<Unit filename="IMoveDirection.cpp">
+			<Option virtualFolder="MoveDirection/IMoveDirection/" />
+		</Unit>
+		<Unit filename="IMoveDirection.h">
+			<Option virtualFolder="MoveDirection/IMoveDirection/" />
+		</Unit>
+		<Unit filename="LeftCollisionResolution.cpp">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="LeftCollisionResolution.h">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="LootComponents.cpp">
+			<Option virtualFolder="LootGenerator/LootComponents/" />
+		</Unit>
+		<Unit filename="LootComponents.h">
+			<Option virtualFolder="LootGenerator/LootComponents/" />
+		</Unit>
+		<Unit filename="LootGenerator.cpp">
+			<Option virtualFolder="LootGenerator/" />
+		</Unit>
+		<Unit filename="LootGenerator.h">
+			<Option virtualFolder="LootGenerator/" />
+		</Unit>
+		<Unit filename="MainMenu.cpp">
+			<Option virtualFolder="MainMenu/" />
+		</Unit>
+		<Unit filename="MainMenu.h">
+			<Option virtualFolder="MainMenu/" />
+		</Unit>
+		<Unit filename="MoveDirection.cpp">
+			<Option virtualFolder="MoveDirection/MoveDirection/" />
+		</Unit>
+		<Unit filename="MoveDirection.h">
+			<Option virtualFolder="MoveDirection/MoveDirection/" />
+		</Unit>
+		<Unit filename="OptionComponent.cpp">
+			<Option virtualFolder="MainMenu/OptionComponent/" />
+		</Unit>
+		<Unit filename="OptionComponent.h">
+			<Option virtualFolder="MainMenu/OptionComponent/" />
+		</Unit>
+		<Unit filename="Player.cpp">
+			<Option virtualFolder="Player/" />
+		</Unit>
+		<Unit filename="Player.h">
+			<Option virtualFolder="Player/" />
+		</Unit>
+		<Unit filename="Rankings.cpp">
+			<Option virtualFolder="MainMenu/Rankings/" />
+		</Unit>
+		<Unit filename="Rankings.h">
+			<Option virtualFolder="MainMenu/Rankings/" />
+		</Unit>
+		<Unit filename="RightCollisionResolution.cpp">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="RightCollisionResolution.h">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="ScoreComponent.cpp">
+			<Option virtualFolder="MainMenu/Rankings/ScoreComponent/" />
+		</Unit>
+		<Unit filename="ScoreComponent.h">
+			<Option virtualFolder="MainMenu/Rankings/ScoreComponent/" />
+		</Unit>
+		<Unit filename="Snake.cpp">
+			<Option virtualFolder="Snake/" />
+		</Unit>
+		<Unit filename="Snake.h">
+			<Option virtualFolder="Snake/" />
+		</Unit>
+		<Unit filename="SnakeComponent.cpp">
+			<Option virtualFolder="Snake/SnakeComponent/" />
+		</Unit>
+		<Unit filename="SnakeComponent.h">
+			<Option virtualFolder="Snake/SnakeComponent/" />
+		</Unit>
+		<Unit filename="Snaky.cpp" />
+		<Unit filename="TopCollisionResolution.cpp">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Unit filename="TopCollisionResolution.h">
+			<Option virtualFolder="Collision/CollisionResolution/" />
+		</Unit>
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
